@@ -1,5 +1,6 @@
 import osmnx as ox
 import pandas as pd
+from pathlib import Path
 
 place = "Kathmandu, Nepal"
 
@@ -45,4 +46,5 @@ stops = stops.dropna(subset=["stop_name"]).drop_duplicates(subset=["stop_lat", "
 print(f"{len(stops)} stops")
 print(stops.head())
 
-stops.to_csv("stops.txt", index=False)
+filepath = Path("./gtfs/stops.txt")
+stops.to_csv(filepath, index=False)

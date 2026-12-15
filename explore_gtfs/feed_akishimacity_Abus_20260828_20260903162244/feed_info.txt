@@ -1,2 +1,0 @@
-feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version
-昭島市,https://www.city.akishima.lg.jp/index.html,ja,20260828,20270827,2026/03/16改正-見える化ver2.6h

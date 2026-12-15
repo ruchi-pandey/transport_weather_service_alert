@@ -1,5 +1,0 @@
-route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
-10,8000020132071,,Aバス　東ルート,,3,66FFFF,000000
-20,8000020132071,,Aバス　西ルート,,3,FFC000,000000
-30,8000020132071,,Aバス　北ルート,,3,FF5B5B,000000
-40,8000020132071,,Aバス　中央ルート,,3,92D050,000000

@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+8000020132071,昭島市,https://www.city.akishima.lg.jp/kurashi/bus/1002242/1002244.html,Asia/Tokyo,ja,042-544-5111,,koutsutaisaku@city.akishima.lg.jp

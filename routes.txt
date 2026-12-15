@@ -1,2 +1,0 @@
-route_id,route_short_name,route_type
-R1,Bus1,3

@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Explore data / caches
+explore_gtfs/
+cache/
+data/raw/cache/

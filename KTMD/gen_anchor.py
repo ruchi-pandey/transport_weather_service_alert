@@ -2,7 +2,7 @@ import geopandas as gpd
 import pandas as pd
 from shapely.geometry import Point
 
-df = pd.read_csv('./KTMD/stops_geo.txt')
+df = pd.read_csv('./KTMD/stops_cleaned.txt')
 
 df["geometry"] = gpd.GeoSeries.from_wkt(df["geometry"])
 

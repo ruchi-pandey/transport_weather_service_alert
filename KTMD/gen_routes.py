@@ -6,6 +6,7 @@ import osmnx as ox
 
 AGENCY_ID = "8000020132071"
 SERVICE_ID = "WKDAY"
+df = pd.read_csv('./KTMD/gtfs/stops_cleaned.txt')
 
 # 1. Project stops to UTM (Kathmandu -> EPSG:32645 or auto)
 stops_gdf = gpd.GeoDataFrame(df.copy(), geometry="geometry", crs="EPSG:4326")
@@ -40,13 +41,13 @@ stops_m["route_id"] = stops_m.apply(assign_tokyo_route, axis=1)
 
 # 3. Write routes.txt
 routes_df = pd.DataFrame([
-    ("10", AGENCY_ID, "", "Aバス 東ルート", "", 3, "66FFFF", "000000"),
-    ("20", AGENCY_ID, "", "Aバス 西ルート", "", 3, "FFC000", "000000"),
-    ("30", AGENCY_ID, "", "Aバス 北ルート", "", 3, "FF5B5B", "000000"),
-    ("40", AGENCY_ID, "", "Aバス 中央ルート", "", 3, "92D050", "000000"),
+    ("10", AGENCY_ID, "Aバス 東ルート", "", "66FFFF", "000000"),
+    ("20", AGENCY_ID, "Aバス 西ルート", "", "FFC000", "000000"),
+    ("30", AGENCY_ID, "Aバス 北ルート", "", "FF5B5B", "000000"),
+    ("40", AGENCY_ID, "Aバス 中央ルート", "", "92D050", "000000"),
 ], columns=[
-    "route_id", "agency_id", "route_short_name", "route_long_name",
-    "route_desc", "route_type", "route_color", "route_text_color"
+    "route_id", "agency_id", "route_name",
+    "route_desc", "route_type", "route_color"
 ])
 routes_df.to_csv("routes.txt", index=False)
 

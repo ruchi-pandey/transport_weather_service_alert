@@ -39,5 +39,9 @@ candidates = stops_m.sort_values(
 print(candidates[["stop_id", "stop_name", "kw_score", "nearby_stops_600m", "dist_to_center_m"]].head(10))
 anchor_stop_id = candidates.iloc[0]["stop_id"]
 print("Selected anchor stop:", anchor_stop_id)
+
+# Flag the anchor in the stops file
+stops_m["is_anchor"] = stops_m["stop_id"] == anchor_stop_id
+
 anchor_stop_name = candidates.iloc[0]["stop_name"]
 print("Selected anchor stop:", anchor_stop_name)
